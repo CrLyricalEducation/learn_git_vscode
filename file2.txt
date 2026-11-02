@@ -4,3 +4,4 @@ B3
 B4
 B5
 remote
+after B_branch stash
