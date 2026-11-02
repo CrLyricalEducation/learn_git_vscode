@@ -5,3 +5,5 @@ B4
 B5
 remote
 after B_branch stash
+change main commit
+interactive rebase merge
